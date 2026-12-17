@@ -160,7 +160,7 @@ Read costs with `stategraph cost` (skill `stategraph-cost`); the table is here f
 
 ## Other tables
 
-`check_entries`, `check_results`, `cost_snapshots`, `focus_billing_sources`, `revision_hashes`, `revision_tx_hashes`, `security_scans`, `tenants`, `tfvars`, `transaction_logs`, `transaction_output_chunks`, `transaction_plan_operations`, `transaction_subgraphs`, `users`. Run `stategraph sql schema --format=json` for their columns.
+`check_entries`, `check_results`, `cost_snapshots`, `focus_billing_sources`, `revision_hashes`, `revision_tx_hashes`, `security_scans`, `tenant_members` (members of the tenants whose members you manage; empty otherwise), `tenants`, `tfvars`, `transaction_logs`, `transaction_output_chunks`, `transaction_plan_operations`, `transaction_subgraphs`, `users`. Run `stategraph sql schema --format=json` for their columns.
 
 ## Syntax that works
 
